@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+
+<title>Cajazeiras Notícias</title>
+<link>https://cajazeiras.com</link>
+<description>Notícias de Cajazeiras - Teste</description>
+<language>pt-BR</language>
+
+<item>
+<title>Diário do Sertão - Teste</title>
+<description>Primeira notícia de teste do nosso RSS.</description>
+<link>https://www.diariodosertao.com.br</link>
+</item>
+
+<item>
+<title>Radar Sertanejo - Teste</title>
+<description>Segunda notícia de teste do nosso RSS.</description>
+<link>https://radarsertanejo.com.br</link>
+</item>
+
+<item>
+<title>Bem-vindo!</title>
+<description>Este é o primeiro RSS criado para testes com o KX.</description>
+<link>https://google.com</link>
+</item>
+
+</channel>
+</rss>
